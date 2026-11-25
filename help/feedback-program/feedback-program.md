@@ -1,12 +1,12 @@
 ---
 title: Programme de retour d’informations Adobe
 description: Programme de retour d’informations Adobe
-hide: true
+index: true
 solution: CX Enterprise
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 9d6bb04c884f3ccdbe3a6f5ddfd6500984464b21
+source-git-commit: 17f0b74fedb2260a13d089bc6b3a3a6376a74ae6
 workflow-type: tm+mt
 source-wordcount: '530'
 ht-degree: 0%
@@ -23,8 +23,8 @@ ht-degree: 0%
 
 | Type de programme | Également Appelé |
 | --- | --- |
-| {type=Informative} | Co-innovation, Accès précoce, Expérimental |
-| [!BADGE Premium &#x200B;]{type=Positive} | Explorateurs, Aperçu |
+| [!BADGE Alpha]{type=Informative} | Co-innovation, Accès précoce, Expérimental |
+| [!BADGE Premium]{type=Positive} | Explorateurs, Aperçu |
 | [!BADGE Comités consultatifs]{type=Neutral} | Comité consultatif client, Comité consultatif des utilisateurs |
 | [!BADGE User Labs]{type=Caution} | Études d&#39;utilisation, activités de recherche, examens de concepts |
 
@@ -77,7 +77,7 @@ En tant que créateur d’expériences, vous êtes considéré comme l’expert.
 
 Contactez votre représentant de compte Adobe dès aujourd’hui pour obtenir plus d’informations ainsi que sur les conditions d’éligibilité.
 
-[![bouton de connexion](assets/sign-in-button.svg){width="100"}](https://experienceleague.adobe.com/fr/feedback-program){target="_blank"}
+[Bouton de connexion ![](assets/sign-in-button.svg){width="100"}](https://experienceleague.adobe.com/fr/feedback-program){target="_blank"}
 
 <!--
 [!BADGE Join Today]{type=Informative url="https://experienceleague.adobe.com/fr/feedback-program" newtab=true tooltip="Go to https://experienceleague.adobe.com/fr/feedback-program"}
