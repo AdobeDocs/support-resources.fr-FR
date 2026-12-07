@@ -54,7 +54,7 @@ Le tableau suivant vous guide pour choisir le modèle d’identité qui convient
 <th scope="row"><strong>Principales offres</strong></th>
 <td>Créé, détenu et géré par l’organisation. L’entreprise gère les informations d’identification des utilisateurs et utilisatrices et utilise l’authentification unique (SSO) via un fournisseur d’identité SAML2 (IdP).</td>
 <td>Créé, détenu et géré par l’organisation. L’organisation conserve les droits exclusifs de création de comptes d’utilisateurs sur les domaines vérifiés.</td>
-<td>Créé, détenu et géré par l’utilisateur final. Adobe effectue l’authentification et l’utilisateur final gère l’identité. En fonction du <a href="https://helpx.adobe.com/fr/enterprise/using/storage-for-business.html">modèle de stockage</a>, les utilisateurs et les entreprises conservent le contrôle des fichiers et des données. Les comptes Adobe ID sont créés sur des domaines non vérifiés, publics ou approuvés. Voir le point 2 de la section « Notes » ci-dessous.</td>
+<td>Créé, détenu et géré par l’utilisateur final. Adobe effectue l’authentification et l’utilisateur final gère l’identité. En fonction du <a href="https://helpx.adobe.com/fr/enterprise/using/storage-for-business.html">modèle de stockage</a>, les utilisateurs ou les entreprises conservent le contrôle des fichiers et des données. Les comptes Adobe ID sont créés sur des domaines non vérifiés, publics ou approuvés. Voir le point 2 de la section « Notes » ci-dessous.</td>
 </tr>
 <tr>
 <th scope="row"><strong>Propriété du compte et des données</strong></th>
@@ -136,7 +136,7 @@ Le tableau suivant vous guide pour choisir le modèle d’identité qui convient
 >[!NOTE]
 >
 >1. La politique de mot de passe pour Creative Cloud pour les équipes est identique à celle de Creative Cloud pour les individus.
->1. Les utilisateurs d’Adobe ID s’authentifient avec leurs informations d’identification Adobe ID ou selon le modèle d’authentification de leur organisation (SSO, 2FA, etc.). Dans de tels scénarios, les utilisateurs sont redirigés vers la page de l’authentification unique de l’organisation propriétaire. Après l’authentification, les utilisateurs peuvent devoir [choisir un profil professionnel](https://helpx.adobe.com/fr/enterprise/kb/enterprise-id-faq.html#choose-profile).
+>1. Les utilisateurs d’Adobe ID s’authentifient avec leurs informations d’identification Adobe ID ou selon le modèle d’authentification de leur organisation (SSO, 2FA, etc.). Dans de tels scénarios, les utilisateurs sont redirigés vers la page de l’authentification unique de l’organisation propriétaire. Après l&#39;authentification, les utilisateurs devront peut-être [choisir un profil professionnel](https://helpx.adobe.com/fr/enterprise/kb/enterprise-id-faq.html#choose-profile).
 
 ## Utilisation des ID Adobe personnels
 
@@ -202,7 +202,7 @@ Adobe met à jour toutes les équipes et tous les clients d’entreprise pour ut
 >[!NOTE]
 >
 >1. La politique de mot de passe pour Creative Cloud pour les équipes est identique à celle de Creative Cloud pour les individus.
->1. Pour les clients Creative Cloud abonnement Entreprise qui utilisent [stockage d’entreprise](https://helpx.adobe.com/fr/enterprise/using/manage-adobe-storage.html), les administrateurs peuvent ajouter des utilisateurs Adobe ID à Admin Console, mais ne peuvent pas les ajouter aux profils de produits. Les administrateurs doivent migrer les utilisateurs d’Adobe ID vers un autre type d’identité.
+>1. Pour les clients Creative Cloud abonnement Entreprise qui utilisent [le stockage d’entreprise](https://helpx.adobe.com/fr/enterprise/using/manage-adobe-storage.html), les administrateurs peuvent ajouter des utilisateurs Adobe ID à Admin Console, mais ne peuvent pas les ajouter aux profils de produit. Les administrateurs doivent migrer les utilisateurs d’Adobe ID vers un autre type d’identité.
 >1. Certains produits et services, tels que **Adobe Licensing Website, ne prennent en charge que** Adobe ID.
 
 ## Plus comme ceci
