@@ -167,7 +167,7 @@ La fonction **[!UICONTROL Demander un rappel]** est désormais disponible pour l
 
 1. Une nouvelle page d’accueil centralisée offre une vue d’ensemble des activités d’assistance, y compris le nombre de cas par priorité, les cas en attente de votre réponse, l’état du produit en temps réel et les alertes système dans un seul tableau de bord.
 
-1. Le sélecteur d’organisation **** dans le coin supérieur gauche vous permet de basculer entre les organisations. Le portail met automatiquement à jour les données de cas, le statut des produits et les informations d’assistance pour l’organisation sélectionnée.
+1. Le sélecteur d’organisation **&#x200B;**&#x200B;dans le coin supérieur gauche vous permet de basculer entre les organisations. Le portail met automatiquement à jour les données de cas, le statut des produits et les informations d’assistance pour l’organisation sélectionnée.
 
 1. Le bouton (bascule) Portail permet de basculer entre le portail repensé et le portail d’assistance Experience League actuel à tout moment. Les deux expériences restent entièrement synchronisées afin que les données de votre dossier restent à jour.
 
