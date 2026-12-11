@@ -36,33 +36,33 @@ La hiérarchie administrative peut être utilisée pour répondre aux besoins un
 
 >[!NOTE]
 >
->La hiérarchie administrative ne s’applique pas aux équipes et aux clients. Les clients Teams disposent d’un rôle **Administrateur système** unique. Le propriétaire du contrat (_précédemment appelé&#x200B;**administrateur de Principal**&#x200B;_) est l&#39;administrateur système qui a accès aux détails du contrat et à l&#39;historique de facturation. Si vous êtes le propriétaire actuel du contrat, vous pouvez nommer un administrateur système existant (_ précédemment appelé **administrateur secondaire**&#x200B;_) comme propriétaire du contrat.
+>La hiérarchie administrative ne s’applique pas aux équipes et aux clients. Les clients Teams ont un seul rôle **Administrateur système**. Le propriétaire du contrat (_précédemment appelé&#x200B;**administrateur de Principal**_) est l&#39;administrateur système qui a accès aux détails du contrat et à l&#39;historique de facturation. Si vous êtes le propriétaire actuel du contrat, vous pouvez désigner un administrateur système existant (_ auparavant appelé **administrateur secondaire**_) comme propriétaire du contrat.
 
-![image admin](../assets/storage_admin.png)
+![image de l’administrateur](../assets/storage_admin.png)
 
 _Hiérarchie des rôles d’administrateur_
 
 | Rôle | Description |
 |--- |--- |
-| **Administrateur système** | Super utilisateur pour l’organisation. Il est autorisé à effectuer toutes les tâches administratives dans Admin Console.<br>Il est également autorisé à déléguer les fonctionnalités administratives suivantes à d’autres utilisateurs et utilisatrices : administrateur de produit, administrateur de profil de produit, administrateur de groupe d’utilisateurs, administrateur de déploiement et administrateur d’assistance. |
+| **Administrateur système** | Super utilisateur pour l&#39;organisation ; autorisé à effectuer toutes les tâches administratives dans Admin Console.<br>Est également autorisé à déléguer les fonctionnalités administratives suivantes à d&#39;autres utilisateurs : administrateur de produit, administrateur de profil de produit, administrateur de groupe d&#39;utilisateurs, administrateur de déploiement et administrateur de support. |
 | **Administrateur de produit** | Administre les produits affectés à cet administrateur et toutes les fonctions administratives associées, qui incluent :<ul><li>Création de profils de produit</li><li>Ajoutez des utilisateurs et des groupes d’utilisateurs à l’organisation, mais ne les supprimez pas</li><li>Ajouter ou supprimer des utilisateurs et des groupes d’utilisateurs des profils de produit</li><li>Ajouter ou supprimer des administrateurs de profil de produit des profils de produit</li><li>Ajouter ou supprimer d’autres administrateurs de produit du produit</li><li>Ajout ou suppression d’administrateurs de groupe dans des groupes</li></ul> |
 | **Administrateur de profil de produit** | Gère les descriptions du profil de produit attribuées à cet administrateur et toutes les fonctions administratives associées, notamment :<ul><li>Ajoutez des utilisateurs et des groupes d’utilisateurs à l’organisation, mais ne les supprimez pas</li><li>Ajouter ou supprimer des utilisateurs et des groupes d’utilisateurs des profils de produit</li><li>Attribuer ou révoquer des autorisations de produit aux utilisateurs et aux groupes d’utilisateurs à partir des profils de produit</li><li>Gérer les rôles de produit des utilisateurs et des groupes d’utilisateurs pour les profils de produit |
-| **Administrateur de groupe d’utilisateurs** | Administre les descriptions des groupes d’utilisateurs affectées à cet administrateur et toutes les fonctions administratives associées, qui comprennent :<ul><li>Ajout ou suppression d’utilisateurs à des groupes</li><li>Ajouter ou supprimer des administrateurs de groupe d’utilisateurs des groupes |
+| **Administrateur de groupe d&#39;utilisateurs** | Administre les descriptions des groupes d’utilisateurs affectées à cet administrateur et toutes les fonctions administratives associées, qui comprennent :<ul><li>Ajout ou suppression d’utilisateurs à des groupes</li><li>Ajouter ou supprimer des administrateurs de groupe d’utilisateurs des groupes |
 | **Administrateur de déploiement** | Crée, gère et déploie des packages logiciels et des mises à jour pour les utilisateurs finaux. |
-| **Administrateur de l’assistance** | Rôle non administratif qui a accès à des informations relatives à l’assistance, telles que les rapports de problèmes signalés par les clients et les clientes. |
+| **Administrateur de l&#39;assistance** | Rôle non administratif qui a accès à des informations relatives à l’assistance, telles que les rapports de problèmes signalés par les clients et les clientes. |
 | **Administrateur de stockage** | Gère l’administration du stockage de l’organisation. L’administrateur peut afficher la consommation de stockage des utilisateurs actifs et inactifs et transférer le contenu à d’autres destinataires. |
 
-Pour obtenir la liste détaillée des autorisations et des privilèges associés à chaque rôle d’administrateur, voir [Autorisations](#enterprise-admins-permissions-matrix).
+Pour obtenir une liste détaillée des autorisations et des privilèges pour chaque rôle d’administrateur, voir [Autorisations](#enterprise-admins-permissions-matrix).
 
 ## Ajouter un rôle d’administrateur d’entreprise {#add-enterprise-role}
 
 Application : clients Adobe Grands comptes.
 
-En tant qu’administrateur, vous pouvez attribuer un rôle d’administrateur à d’autres utilisateurs en leur donnant les mêmes privilèges que vous possédez ou des privilèges pour un rôle sous votre rôle d’administrateur dans la hiérarchie, comme décrit [ci-dessus](#administrative-hierarchy). Par exemple, en tant qu’administrateur de produit, vous pouvez accorder des privilèges d’administrateur de produit ou des privilèges d’administrateur de profil de produit à un utilisateur, mais pas des privilèges d’administrateur de déploiement. Pour connaître les autorisations relatives à Admin Console, consultez la [matrice des autorisations](#enterprise-admins-permissions-matrix).
+En tant qu&#39;administrateur, vous pouvez attribuer un rôle d&#39;administrateur à d&#39;autres utilisateurs en leur accordant les mêmes privilèges que vous ou les mêmes privilèges pour un rôle sous votre rôle d&#39;administrateur dans la hiérarchie, comme décrit [ci-dessus](#administrative-hierarchy). Par exemple, en tant qu’administrateur de produit, vous pouvez accorder des privilèges d’administrateur de produit ou des privilèges d’administrateur de profil de produit à un utilisateur, mais pas des privilèges d’administrateur de déploiement. Pour connaître les autorisations sur Admin Console, consultez la [matrice des autorisations](#enterprise-admins-permissions-matrix).
 
 Pour ajouter ou inviter un administrateur :
 
-1. Dans **[&#128279;](https://adminconsole.adobe.com/)**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**.
+1. Dans le **[Adobe Admin Console](https://adminconsole.adobe.com/)**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**.
 
    Vous pouvez également accéder au produit, au profil de produit ou au groupe d’utilisateurs approprié et accéder à l’onglet **[!UICONTROL Administrateurs]**.
 
@@ -75,7 +75,7 @@ Pour ajouter ou inviter un administrateur :
    >* Les options de cet écran dépendent de votre compte et de votre rôle d’administrateur. Vous pouvez soit accorder les mêmes privilèges que vous, soit accorder des privilèges pour un rôle sous le vôtre dans la hiérarchie.
    >* En tant qu’administrateur système d’une équipe, vous ne pouvez affecter qu’un seul rôle d’administrateur : Administrateur système.
 
-1. Sélectionnez un ou plusieurs rôles d’administrateur.
+1. Select un ou plusieurs rôles d’administrateur.
 1. Pour les types d’administrateur tels que Administrateur de produit, Administrateur de profil de produit et Administrateur de groupe d’utilisateurs, sélectionnez respectivement les produits, profils et groupes spécifiques.
 
    >[!NOTE]
@@ -84,11 +84,11 @@ Pour ajouter ou inviter un administrateur :
 
    ![ajouter un administrateur](../assets/add-admin.png)
 
-1. Vérifiez les rôles d’administrateur affectés à l’utilisateur et cliquez sur **[!UICONTROL Enregistrer]**.
+1. Vérifiez les rôles d&#39;administrateur affectés à l&#39;utilisateur et cliquez sur **[!UICONTROL Enregistrer]**.
 
-L’utilisateur reçoit une invitation par e-mail concernant les nouveaux privilèges d’administration de `message@adobe.com`.
+L&#39;utilisateur reçoit une invitation par courrier électronique concernant les nouveaux privilèges d&#39;administration de `message@adobe.com`.
 
-Les utilisateurs doivent cliquer sur **[!UICONTROL Commencer]** dans l’e-mail pour rejoindre l’organisation. Si les nouveaux administrateurs n’utilisent pas le lien **[!UICONTROL Commencer]** dans l’invitation par e-mail, ils ne pourront pas se connecter à Admin Console.
+Les utilisateurs doivent cliquer sur **[!UICONTROL Commencer]** dans l&#39;e-mail pour rejoindre l&#39;organisation. Si les nouveaux administrateurs n’utilisent pas le lien **[!UICONTROL Prise en main]** dans l’invitation par e-mail, ils ne pourront pas se connecter à Admin Console.
 
 Dans le cadre du processus de connexion, les utilisateurs peuvent être invités à configurer un profil Adobe s’ils n’en ont pas déjà un. Si plusieurs profils sont associés à leur adresse e-mail, les utilisateurs doivent choisir « Rejoindre l’équipe » (si cela vous est demandé), puis sélectionner le profil associé à la nouvelle organisation.
 
@@ -102,7 +102,7 @@ En tant qu’administrateur, vous pouvez attribuer le rôle d’administrateur s
 
 Pour ajouter ou inviter un administrateur système :
 
-1. Dans **&#x200B;**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**.
+1. Dans le **[!UICONTROL Adobe Admin Console]**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**.
 
    Une liste des administrateurs existants s’affiche.
 
@@ -118,8 +118,8 @@ Pour ajouter ou inviter un administrateur système :
 
 ![image d’administration d’équipes](../assets/teams-admin.png)
 
-Comme tous les utilisateurs d’une organisation en équipes sont des utilisateurs Business ID, ils reçoivent une invitation par e-mail concernant les nouveaux privilèges d’administration de `message@adobe.com`.
-Les utilisateurs doivent cliquer sur **[!UICONTROL Commencer]** dans l’e-mail pour rejoindre l’organisation.
+Puisque tous les utilisateurs d&#39;une organisation d&#39;équipes sont des utilisateurs Business ID, ils reçoivent une invitation par e-mail concernant les nouveaux privilèges d&#39;administration de `message@adobe.com`.
+Les utilisateurs doivent cliquer sur **[!UICONTROL Commencer]** dans l&#39;e-mail pour rejoindre l&#39;organisation.
 
 Dans le cadre du processus de connexion, les utilisateurs peuvent être invités à configurer un profil Adobe s’ils n’en ont pas déjà un. Si plusieurs profils sont associés à leur adresse e-mail, les utilisateurs doivent choisir « Rejoindre l’équipe » (si cela vous est demandé), puis sélectionner le profil associé à la nouvelle organisation.
 
@@ -133,14 +133,14 @@ En tant qu’administrateur, vous pouvez modifier le rôle d’administrateur d�
 
 Pour modifier des rôles d’administrateur :
 
-1. Dans **&#x200B;**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**. La liste des administrateurs existants s’affiche.
+1. Dans le **[!UICONTROL Adobe Admin Console]**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**. La liste des administrateurs existants s’affiche.
 
    Vous pouvez également accéder au produit, au profil de produit ou au groupe d’utilisateurs approprié et accéder à l’onglet **[!UICONTROL Administrateurs]**.
 
 1. Cliquez sur le nom de l’administrateur à modifier.
-1. Dans le **[!UICONTROL Détails de l’utilisateur]**, cliquez sur ![icône](../assets/one-console-ellipses.png) dans la section **Droits d’administration** et sélectionnez **[!UICONTROL Modifier les droits d’administration]**.
+1. Dans les **[!UICONTROL Détails de l’utilisateur]**, cliquez sur ![icône](../assets/one-console-ellipses.png) pour la section **Droits d’administration** et choisissez **[!UICONTROL Modifier les droits d’administration]**.
 
-   ![modifier droits d’administration](../assets/admin-rights-section.png)
+   ![modifier les droits d’administration](../assets/admin-rights-section.png)
 
 1. Modifiez les droits d’administration et enregistrez vos modifications.
 
@@ -152,13 +152,13 @@ En tant qu’administrateur système d’équipes, vous pouvez supprimer les pri
 
 Pour révoquer les privilèges d’administrateur système :
 
-1. Dans **&#x200B;**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**.
+1. Dans le **[!UICONTROL Adobe Admin Console]**, choisissez **[!UICONTROL Utilisateurs]** > **[!UICONTROL Administrateurs]**.
 
    La liste des administrateurs existants s’affiche.
 
-1. Dans le **[!UICONTROL Détails de l’utilisateur]**, cliquez sur ![icône](../assets/one-console-ellipses.png) à droite de la section **[!UICONTROL Droits d’administration]** et choisissez **[!UICONTROL Modifier les droits d’administration]**.
+1. Dans les **[!UICONTROL Détails de l’utilisateur]**, cliquez sur ![icône](../assets/one-console-ellipses.png) à droite de la section **[!UICONTROL Droits d’administration]** et choisissez **[!UICONTROL Modifier les droits d’administration]**.
 
-   ![modifier droits d’administration](../assets/admin-rights-section.png)
+   ![modifier les droits d’administration](../assets/admin-rights-section.png)
 
 1. Modifiez les droits d’administration et enregistrez vos modifications.
 
@@ -166,9 +166,9 @@ Pour révoquer les privilèges d’administrateur système :
 
 Application : clients Grands comptes des équipes Adobe.
 
-Pour révoquer les autorisations d’administrateur, sélectionnez un utilisateur, puis cliquez sur **[!UICONTROL Supprimer l’administrateur]**.
+Pour révoquer les autorisations d&#39;administrateur, sélectionnez un utilisateur, puis cliquez sur **[!UICONTROL Supprimer l&#39;administrateur]**.
 
-![supprimer l’image d’administrateur](../assets/remove-admin.png)
+![supprimer l&#39;image d&#39;administrateur](../assets/remove-admin.png)
 
 >[!NOTE]
 >
