@@ -25,31 +25,31 @@ topic_v2:
 source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
 workflow-type: tm+mt
 source-wordcount: '1045'
-ht-degree: 1%
+ht-degree: 2%
 ---
 # Mettre à jour les politiques d’organisation dans le Global Admin Console
 
-**S’applique à :** Entreprise
+**S&#39;applique à :** Entreprise
 
 Découvrez comment un administrateur global peut définir et modifier des politiques pour une organisation et ses enfants dans Global Admin Console.
 
 >[!NOTE]
 >
->Dans [&#128279;](https://helpx.adobe.com/fr/enterprise/global-admin-console/adopt-global-administration.html), sélectionnez une organisation dans la hiérarchie et accédez à l’onglet **Politiques** pour autoriser ou refuser les politiques, ou les verrouiller.
+>Dans le [Global Admin Console](https://helpx.adobe.com/fr/enterprise/global-admin-console/adopt-global-administration.html), sélectionnez une organisation dans la hiérarchie, puis accédez à l’onglet **Politiques** pour autoriser ou refuser les politiques, ou les verrouiller.
 >
 > [Connexion au Global Admin Console](https://global-admin-console.adobe.com/)
 
 Les politiques sont associées à une organisation et limitent les opérations qui peuvent être effectuées sur cette organisation. Lorsqu’une valeur de politique est définie, elle limite ou active les actions à partir de ce moment.
-Par exemple, si la politique **Demander les domaines** est définie sur *non autorisé*, aucun domaine supplémentaire ne peut être demandé, mais les domaines demandés avant de définir la valeur de la politique ne sont pas affectés.
+Par exemple, si la politique **Demander des domaines** est définie sur *non autorisée*, aucun domaine supplémentaire ne peut être demandé, mais les domaines demandés avant de définir la valeur de la politique ne sont pas affectés.
 
 ## Configuration des politiques
 
 Pour modifier les politiques d’une organisation, procédez comme suit :
 
 1. Dans le Global Admin Console, [sélectionnez une organisation](https://helpx.adobe.com/fr/enterprise/global-admin-console/overview.html) à modifier, puis accédez à l’onglet **[!UICONTROL Politiques]**.
-1. Sélectionnez le bouton (bascule) de la politique appropriée à autoriser ou non. Vous pouvez également verrouiller une politique de sorte que seul un administrateur global de l’[organisation sélectionnée](https://helpx.adobe.com/fr/enterprise/global-admin-console/overview.html) ou de son organisation parent puisse la modifier ou la déverrouiller.
+1. Select le bouton (bascule) de la politique appropriée pour l’autoriser ou la refuser. Vous pouvez également verrouiller une politique afin que personne d&#39;autre qu&#39;un administrateur global de l&#39;organisation [sélectionnée](https://helpx.adobe.com/fr/enterprise/global-admin-console/overview.html) ou de son organisation parente ne puisse la modifier ou la déverrouiller.
 1. Pour verrouiller une politique, sélectionnez l’icône **[!UICONTROL Verrouiller]** ![Verrouiller](./assets/lock.png). Survoler le verrou affiche le nom de l’organisation sélectionnée. En savoir plus sur les [verrous de politique](#policy-locks).
-1. Sélectionnez **[!UICONTROL Vérifier les modifications en attente]** une fois la modification des organisations terminée. Après la révision, sélectionnez **[!UICONTROL Envoyer les modifications]** pour les [exécuter](https://helpx.adobe.com/fr/enterprise/global-admin-console/execute-jobs.html).
+1. Select **[!UICONTROL Vérifiez les modifications en attente]** une fois la modification des organisations terminée. Après révision, sélectionnez **[!UICONTROL Envoyer les modifications]** pour [les exécuter](https://helpx.adobe.com/fr/enterprise/global-admin-console/execute-jobs.html).
 
 ## Verrouillages de politique {#policy-locks}
 
@@ -59,50 +59,50 @@ Pour créer un environnement verrouillé, définissez les valeurs de politique s
 
 ### Exemple : environnement verrouillé
 
-Si Elissa, l’administrateur global de *Division Acme*, crée des organisations enfants *Marketing* et *Ingénierie*, ajoute Robert en tant qu’administrateur global de *Marketing* et Sarah en tant qu’administrateur global de *Ingénierie*. Ensuite, elle définit plusieurs politiques sur *Interdit* et *verrouille*. Elissa peut ensuite déverrouiller et modifier les valeurs de politique lorsqu’elle choisit *Division Acme* comme organisation sélectionnée, mais Robert et Sarah ne peuvent pas déverrouiller les politiques sur les organisations dont ils sont administrateurs globaux, car les politiques sont verrouillées par l’organisation *Division Acme*.
+Si Elissa, l’administrateur global de la *division Acme*, crée des organisations enfants *Marketing* et *Ingénierie*, ajoute Robert en tant qu’administrateur global de *Marketing* et Sarah en tant qu’administrateur global de *Ingénierie*. Ensuite, elle définit plusieurs politiques sur *Non autorisé* et *verrouillages*. Elissa peut ensuite déverrouiller et modifier les valeurs de la politique lorsqu’elle choisit *Division Acme* comme organisation sélectionnée, mais Robert et Sarah ne peuvent pas déverrouiller les politiques sur les organisations dont ils sont administrateurs globaux, car les politiques sont verrouillées par l’organisation *Division Acme*.
 
 ## Détails de la politique
 
 ### Gestion de l&#39;organisme
 
-| Nom de la stratégie | Description |
+| Nom de la politique | Description |
 | --- | --- |
-| **Créer des organisations enfants** | Permet aux administrateurs globaux de créer des organisations enfants. Si *désactivé*, aucune organisation enfant ne peut être créée. |
-| **Renommer l’organisation** | Si cela est autorisé, un administrateur global ou système peut renommer l’organisation. Il contrôle également la modification du pays/de la région de l’organisation. Le chemin d&#39;accès d&#39;une organisation peut également être modifié indépendamment de ce paramètre de stratégie si une organisation parent est renommée ou si l&#39;organisation ou un ancêtre de l&#39;organisation est reparé. |
-| **Supprimer organisations** | Permet aux administrateurs globaux de supprimer les organisations enfants. Cela devient plus important lorsque les organisations disposant d’un stockage d’entreprise sont activées en raison du risque de suppression des ressources utilisateur. |
+| **Créer Des Organisations Enfants** | Permet aux administrateurs globaux de créer des organisations enfants. Si *off*, aucune organisation enfant ne peut être créée. |
+| **Renommer L’Organisation** | Si cela est autorisé, un administrateur global ou système peut renommer l’organisation. Il contrôle également la modification du pays/de la région de l’organisation. Le chemin d&#39;accès d&#39;une organisation peut également être modifié indépendamment de ce paramètre de stratégie si une organisation parent est renommée ou si l&#39;organisation ou un ancêtre de l&#39;organisation est reparé. |
+| **Supprimer Des Organisations** | Permet aux administrateurs globaux de supprimer les organisations enfants. Cela devient plus important lorsque les organisations disposant d’un stockage d’entreprise sont activées en raison du risque de suppression des ressources utilisateur. |
 
 ### Gestion des administrateurs
 
-| Nom de la stratégie | Description |
+| Nom de la politique | Description |
 | --- | --- |
-| **Ajouter ou supprimer des administrateurs** | Permet aux administrateurs globaux d’ajouter de nouveaux administrateurs à une organisation. Si *désactivé*, les nouveaux administrateurs ne peuvent pas être ajoutés. |
-| **Hériter des administrateurs système du parent lors de la création de l’organisation enfant** | Lorsque les administrateurs globaux créent des organisations enfants, les administrateurs système du parent deviennent automatiquement les administrateurs système de la nouvelle organisation. Cette politique est *désactivée* défaut. |
-| **Gérer les administrateurs** | Permet aux administrateurs globaux de modifier ou de supprimer/modifier les autorisations d’administrateur. |
+| **Ajouter ou supprimer des administrateurs** | Permet aux administrateurs globaux d’ajouter de nouveaux administrateurs à une organisation. Si *off*, les nouveaux administrateurs ne peuvent pas être ajoutés. |
+| **Hériter des administrateurs système du parent lors de la création de l’organisation enfant** | Lorsque les administrateurs globaux créent des organisations enfants, les administrateurs système du parent deviennent automatiquement les administrateurs système de la nouvelle organisation. Par défaut, cette politique est *désactivée*. |
+| **Gérer Les Administrateurs** | Permet aux administrateurs globaux de modifier ou de supprimer/modifier les autorisations d’administrateur. |
 
 ### Gestion des utilisateurs et utilisatrices
 
-| Nom de la stratégie | Description |
+| Nom de la politique | Description |
 | --- | --- |
-| **Hériter des utilisateurs des répertoires gérés par l’organisation parent** | Cette politique doit être activée *activée* et active avant de créer l’organisation enfant. Lorsqu’une organisation enfant est créée, les utilisateurs de l’organisation parent sont disponibles en tant qu’utilisateurs dans l’organisation enfant. En d’autres termes, cette politique établit automatiquement une relation de confiance entre le parent et l’enfant lorsque le nouvel enfant est créé dans GAC. Pour les organisations existantes, toute relation de confiance avant d’être ajoutée au GAC restera une fois introduite dans le GAC. S’il n’existe aucune relation d’approbation en place, le processus habituel de demande d’approbation doit être suivi. Pour que cette politique soit efficace, l’administrateur global qui crée la nouvelle organisation doit également être un administrateur système de l’organisation parent avec le domaine revendiqué. Dans le cas contraire, la relation d’approbation de domaine ne sera pas héritée dans l’organisation nouvellement créée. |
+| **Hériter des utilisateurs des répertoires gérés par l&#39;organisation parent** | Cette politique doit être activée *le* et activée avant de créer l’organisation enfant. Lorsqu’une organisation enfant est créée, les utilisateurs de l’organisation parent sont disponibles en tant qu’utilisateurs dans l’organisation enfant. En d’autres termes, cette politique établit automatiquement une relation de confiance entre le parent et l’enfant lorsque le nouvel enfant est créé dans GAC. Pour les organisations existantes, toute relation de confiance avant d’être ajoutée au GAC restera une fois introduite dans le GAC. S’il n’existe aucune relation d’approbation en place, le processus habituel de demande d’approbation doit être suivi. Pour que cette politique soit efficace, l’administrateur global qui crée la nouvelle organisation doit également être un administrateur système de l’organisation parent avec le domaine revendiqué. Dans le cas contraire, la relation d’approbation de domaine ne sera pas héritée dans l’organisation nouvellement créée. |
 | **Ajouter des utilisateurs Adobe ID** | Si cette option est définie, l’organisation ne peut pas ajouter d’utilisateurs de type Adobe ID via Admin Console, l’API User Management (UMAPI) ni aucun mécanisme de synchronisation. |
-| **Gérer les groupes d’utilisateurs** | Si cela est autorisé, les administrateurs globaux, système et des groupes d’utilisateurs peuvent créer, modifier et supprimer des groupes d’utilisateurs. |
+| **Gérer Les Groupes D’Utilisateurs** | Si cela est autorisé, les administrateurs globaux, système et des groupes d’utilisateurs peuvent créer, modifier et supprimer des groupes d’utilisateurs. |
 
 ### Application des répertoires et des domaines
 
-| Nom de la stratégie | Description |
+| Nom de la politique | Description |
 | --- | --- |
-| **Demander des domaines** | S’il est défini, les administrateurs système peuvent demander des domaines sur l’Admin Console. |
-| **Modifier la configuration d’identité** | S’il est défini, les administrateurs système peuvent modifier le paramétrage de la configuration de l’identité utilisateur sur Admin Console. |
+| **Demander Des Domaines** | S’il est défini, les administrateurs système peuvent demander des domaines sur l’Admin Console. |
+| **Modifier la configuration d&#39;identité** | S’il est défini, les administrateurs système peuvent modifier le paramétrage de la configuration de l’identité utilisateur sur Admin Console. |
 
 ### Attribution de produits
 
-| Nom de la stratégie | Description |
+| Nom de la politique | Description |
 | --- | --- |
-| **Gérer les produits** | Permet aux administrateurs globaux d’ajouter ou de supprimer des produits et de modifier les subventions de ressources de produit. |
+| **Gérer Les Produits** | Permet aux administrateurs globaux d’ajouter ou de supprimer des produits et de modifier les subventions de ressources de produit. |
 
 ### Partage de ressources
 
-| Nom de la stratégie | Description |
+| Nom de la politique | Description |
 | --- | --- |
-| **L’administrateur du système ou du stockage peut modifier les paramètres de partage des ressources** | Si cela est autorisé, les administrateurs du stockage et du système peuvent modifier les paramètres de partage des ressources, y compris les contacts de sécurité, la politique de mot de passe et la politique de stockage. |
-| **Hériter de la politique de partage d’un parent lorsqu’une organisation est créée** | Si cela est autorisé, les paramètres de partage des ressources sont hérités du parent lors de la création d’une organisation enfant. Les paramètres de partage des ressources incluent les contacts de sécurité, la politique de mot de passe et la politique de stockage. Cela s’applique uniquement aux organisations nouvellement créées au moment de leur création. Elle est définie sur un parent et affecte la création des organisations enfants sous ce parent. |
+| **L&#39;administrateur système ou de stockage peut modifier les paramètres de partage des ressources** | Si cela est autorisé, les administrateurs du stockage et du système peuvent modifier les paramètres de partage des ressources, y compris les contacts de sécurité, la politique de mot de passe et la politique de stockage. |
+| **Hériter de la politique de partage d&#39;un parent lors de la création d&#39;une organisation** | Si cela est autorisé, les paramètres de partage des ressources sont hérités du parent lors de la création d’une organisation enfant. Les paramètres de partage des ressources incluent les contacts de sécurité, la politique de mot de passe et la politique de stockage. Cela s’applique uniquement aux organisations nouvellement créées au moment de leur création. Elle est définie sur un parent et affecte la création des organisations enfants sous ce parent. |
