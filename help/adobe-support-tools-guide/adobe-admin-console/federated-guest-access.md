@@ -56,7 +56,7 @@ Les invités fédérés ne peuvent se voir attribuer que les produits suivants :
 - GenStudio
 - Workfront
 
-L&#39;affectation de tout autre produit à un invité fédéré [&#x200B; échoue sans utiliser de licence](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html). Pour proposer d’autres produits aux partenaires externes, utilisez une [méthode d’intégration alternative](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html) qui fournit les droits de licence appropriés.
+L&#39;affectation de tout autre produit à un invité fédéré [&#x200B; échoue sans utiliser de licence](https://helpx.adobe.com/fr/business/enterprise/products-entitlements/manage-products/assign-products.html). Pour proposer d’autres produits aux partenaires externes, utilisez une [méthode d’intégration alternative](https://helpx.adobe.com/fr/business/enterprise/users/users-and-groups/manage-users-individually.html) qui fournit les droits de licence appropriés.
 
 ## Avantages de l&#39;accès des invités fédérés
 
@@ -121,9 +121,9 @@ Avant la première connexion, chaque invité fédéré effectue une vérificatio
 
 L’intégration des invités fédérés reflète l’intégration des utilisateurs fédérés standard :
 
-- **Configurer des domaines :** les administrateurs [configurent des domaines invités](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) dans Admin Console.
+- **Configurer des domaines :** les administrateurs [configurent des domaines invités](https://helpx.adobe.com/fr/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) dans Admin Console.
 - **Ajouter des utilisateurs :** les invités fédérés sont ajoutés de la même manière que les utilisateurs fédérés standard.
-- **Attribuer des produits :** les produits sont [attribués](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html) de la même manière, mais seuls [les produits pris en charge](#supported-products) peuvent être attribués. Les produits non pris en charge, tels que Photoshop, échouent sans consommer de licences.
+- **Attribuer des produits :** les produits sont [attribués](https://helpx.adobe.com/fr/business/enterprise/products-entitlements/manage-products/assign-products.html) de la même manière, mais seuls [les produits pris en charge](#supported-products) peuvent être attribués. Les produits non pris en charge, tels que Photoshop, échouent sans consommer de licences.
 - **Envoyer des invitations à collaborer :** Les e-mails d’invitation incluent le nom de l’organisation propriétaire de la ressource ou de l’instance, ce qui réduit la confusion lorsque les utilisateurs changent de profil ou de compte.
 
 Pour faciliter la connexion de l’invité fédéré, pensez à fournir des liens de connexion spécifiques au répertoire. Retrouvez les liens de connexion dans l’Admin Console :
@@ -138,7 +138,7 @@ Tout utilisateur de l’annuaire peut utiliser ces liens de connexion, qu’il s
 
 Lors de la première connexion, les invités fédérés vérifient leur adresse e-mail et acceptent de rejoindre l’organisation invitante. Ensuite, ils se connectent par le biais de l’IdP de l’entreprise invitante, comme les employés, y compris par le biais d’une connexion initiée par IdP.
 
-La saisie d’une adresse e-mail sur la page de connexion standard d’Adobe n’entraîne pas l’ouverture d’un compte invité fédéré. Utilisez plutôt une [connexion initiée par IdP](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) ou un lien de connexion de l’administrateur.
+La saisie d’une adresse e-mail sur la page de connexion standard d’Adobe n’entraîne pas l’ouverture d’un compte invité fédéré. Utilisez plutôt une [connexion initiée par IdP](https://helpx.adobe.com/fr/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) ou un lien de connexion de l’administrateur.
 
 Lorsqu’une adresse e-mail est liée à plusieurs comptes Adobe, le sélecteur de comptes les répertorie tous après la connexion. Contrairement au changement de profil, le changement de compte nécessite une réauthentification, car chaque compte possède sa propre méthode de fédération ou d’authentification.
 
@@ -167,9 +167,9 @@ Le domaine externe que vous essayez d’ajouter peut échouer pendant le process
 
 Si vous avez déjà intégré des partenaires externes à votre organisation, mettez à jour ces comptes plutôt que de créer de nouveaux comptes d’invités fédérés. Cela évite la perte de ressources ou de données.
 
-Si vous avez ajouté des partenaires externes à l’aide de leurs adresses e-mail d’origine, vous devez mettre à jour leurs comptes d’authentification. Voir [Modifier le type d&#39;identité de l&#39;utilisateur](https://helpx.adobe.com/business/enterprise/manage-users/switch-user-identity.html).
+Si vous avez ajouté des partenaires externes à l’aide de leurs adresses e-mail d’origine, vous devez mettre à jour leurs comptes d’authentification. Voir [Modifier le type d&#39;identité de l&#39;utilisateur](https://helpx.adobe.com/fr/business/enterprise/manage-users/switch-user-identity.html).
 
-Si vous avez ajouté des partenaires externes as a Federated ID sous une adresse e-mail différente avec le domaine revendiqué, vous devez mettre à jour leurs adresses e-mail. Pour plus d&#39;informations, voir [Modifier les détails de l&#39;utilisateur](https://helpx.adobe.com/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html).
+Si vous avez ajouté des partenaires externes as a Federated ID sous une adresse e-mail différente avec le domaine revendiqué, vous devez mettre à jour leurs adresses e-mail. Pour plus d&#39;informations, voir [Modifier les détails de l&#39;utilisateur](https://helpx.adobe.com/fr/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html).
 
 **Pourquoi l&#39;affectation de produit échoue-t-elle pour mes invités fédérés ?**
 
