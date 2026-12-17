@@ -36,7 +36,7 @@ ht-degree: 1%
 
 Federated Guest Access permet aux administrateurs d’entreprise d’intégrer des agents externes, des fournisseurs et des consultants dans Adobe Admin Console avec les mêmes normes de sécurité et de connexion unique que celles qui s’appliquent aux employés internes.
 
->[!Iimportant]
+>[ !Iimportant]
 >
 >L’accès des invités fédérés n’est disponible que pour les organisations qui ont acheté une formule d’abonnement pour entreprise directement auprès d’Adobe et qui disposent au moins d’un annuaire fédéré actif. Si l’organisation répond à ces critères, mais que la fonctionnalité est manquante dans Admin Console, contactez [l’assistance Adobe](https://adminconsole.adobe.com/support).
 
@@ -56,7 +56,7 @@ Les invités fédérés ne peuvent se voir attribuer que les produits suivants :
 - GenStudio
 - Workfront
 
-L&#39;affectation de tout autre produit à un invité fédéré [ échoue sans utiliser de licence](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html). Pour proposer d’autres produits aux partenaires externes, utilisez une [méthode d’intégration alternative](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html) qui fournit les droits de licence appropriés.
+L&#39;affectation de tout autre produit à un invité fédéré [&#x200B; échoue sans utiliser de licence](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html). Pour proposer d’autres produits aux partenaires externes, utilisez une [méthode d’intégration alternative](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html) qui fournit les droits de licence appropriés.
 
 ## Avantages de l&#39;accès des invités fédérés
 
