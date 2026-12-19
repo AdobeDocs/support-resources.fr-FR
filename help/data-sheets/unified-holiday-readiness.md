@@ -243,7 +243,7 @@ Pendant la période de pic des ventes pendant les vacances (de mi-novembre à mi
 
 ### Préparation pour la mise à l’échelle
 
-Suivez les recommandations du guide [Planification et réorientation : approche stratégique du pic de saison 2026](https://experienceleague.adobe.com/en/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}, qui fournit des stratégies exploitables à l’aide d’Adobe Commerce (et des outils facultatifs d’Adobe Experience Cloud) pour vous aider à planifier, réorienter et offrir des expériences client exceptionnelles pendant la période la plus chargée de l’année.
+Suivez les recommandations du guide [Planification et réorientation : approche stratégique du pic de saison 2026](https://experienceleague.adobe.com/fr/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}, qui fournit des stratégies exploitables à l’aide d’Adobe Commerce (et des outils facultatifs d’Adobe Experience Cloud) pour vous aider à planifier, réorienter et offrir des expériences client exceptionnelles pendant la période la plus chargée de l’année.
 
 ### Bonnes pratiques
 
